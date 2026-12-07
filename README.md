@@ -87,6 +87,8 @@ The host keeps the ratings table on their own PC. Players who have the mod also 
 
 ## Install
 
+Want this together with my other mods? Use the [VHOLUME Mod Loader](https://github.com/juiceybgg/VHOLUME-Mod-Loader): it installs, updates and removes them for you.
+
 1. Close VHOLUME.
 2. Unzip the download anywhere and run `INSTALL.cmd`.
 
