@@ -2,6 +2,7 @@
 
 ## 0.2.0 (public test build)
 
+- Download re-uploaded: INSTALL.cmd now says which version you are installing, which you have and which is newest, and can fetch the newest one for you.
 - Open matches score every placing on every map: 1st gets 100, down to 10 for last, spread evenly by the number of players on the map. Equal times share the points, no time scores 0. Consistent 2nds and 3rds now add up ([#3](https://github.com/juiceybgg/VHOLUME-Ranked/issues/3)).
 - 1v1 is unchanged: 1 point per map win.
 - First to majority in Open ends the match once the leader can no longer be caught.
