@@ -90,6 +90,8 @@ The host keeps the ratings table on their own PC. Players who have the mod also 
 1. Close VHOLUME.
 2. Unzip the download anywhere and run `INSTALL.cmd`.
 
+Already have an older version installed? Run `RESTORE.cmd` from the old folder first, then `INSTALL.cmd` from the new one. Your saved data stays.
+
 It builds the mod with the game's own script compiler and starts the game when it is done. Python is used for one step: if it is not on your PC, the installer offers to download a portable copy into the mod folder (nothing else changes). The zip already includes it.
 
 - `UPDATE.cmd` after a game update.
