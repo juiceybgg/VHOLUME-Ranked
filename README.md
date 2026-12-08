@@ -8,6 +8,8 @@ Ranked matches in a normal VHOLUME lobby: 1v1 or a full lobby, several maps in a
 
 Download: [releases](../../releases) (the zip is under the newest release)
 
+For VHOLUME Steam build 27187938, Windows.
+
 ## What a match looks like
 
 The host opens the menu with F10, picks the setup and starts. Everyone is taken to the first map.
@@ -94,13 +96,33 @@ Want this together with my other mods? Use the [VHOLUME Mod Loader](https://gith
 
 Updating from an older version: just run `INSTALL.cmd` from the new download. Your saved data stays.
 
-It builds the mod with the game's own script compiler and starts the game when it is done. Python is used for one step: if it is not on your PC, the installer offers to download a portable copy into the mod folder (nothing else changes). The zip already includes it.
+It builds the mod with the game's own script compiler and starts the game when it is done. Python is used for one step, and the download already includes it.
 
 - `UPDATE.cmd` after a game update.
 - `RESTORE.cmd` takes the mod out again.
 - If anything goes wrong: Steam, right-click VHOLUME, Properties, Installed Files, Verify integrity of game files puts the normal game back.
 
 It installs alongside other mods that use the same installer (Shuffle%, GhostView): they are compiled together and each one can be removed on its own. If an older Shuffle% or GhostView installer stops with "both declare ... differently", run `UPDATE.cmd` from this mod instead. It rebuilds all of them.
+
+## Game updated?
+
+Run `UPDATE.cmd`. If that doesn't fix it, check [releases](../../releases) for a new version.
+
+<details>
+<summary>No new version yet? Go back to the matching game version</summary>
+
+1. Press Win+R, enter `steam://open/console`.
+2. Run the command for your VHOLUME Ranked version from the table and wait for *Depot download complete*. The download lands in `steamapps\content\app_4131730\depot_4131731` inside your Steam folder.
+3. Copy the downloaded files over your VHOLUME folder, then run `INSTALL.cmd`.
+
+Steam can update the game again later. Verify integrity of game files gets you back to the latest version.
+
+| VHOLUME Ranked | VHOLUME Steam build | Game updated | Steam console command for that game version |
+|---|---|---|---|
+| 0.2.0 | 27187938 | 2026-12-07 | `download_depot 4131730 4131731 2985679059996029881` |
+| 0.1.0 | 26877153 | 2026-11-25 | `download_depot 4131730 4131731 3802526547632874139` |
+
+</details>
 
 ## Your data
 
