@@ -8,7 +8,7 @@ Ranked matches in a normal VHOLUME lobby: 1v1 or a full lobby, several maps in a
 
 Download: [releases](../../releases) (the zip is under the newest release)
 
-For VHOLUME Steam build 27187938, Windows.
+For VHOLUME Steam build <!-- build -->27187938<!-- /build -->, Windows. [Older versions](https://github.com/juiceybgg/VHOLUME-Ranked/releases)
 
 ## What a match looks like
 
@@ -117,10 +117,13 @@ Run `UPDATE.cmd`. If that doesn't fix it, check [releases](../../releases) for a
 
 Steam can update the game again later. Verify integrity of game files gets you back to the latest version.
 
+<!-- versions -->
 | VHOLUME Ranked | VHOLUME Steam build | Game updated | Steam console command for that game version |
 |---|---|---|---|
-| 0.2.0 | 27187938 | 2026-12-07 | `download_depot 4131730 4131731 2985679059996029881` |
-| 0.1.0 | 26877153 | 2026-11-25 | `download_depot 4131730 4131731 3802526547632874139` |
+| [0.2.0](https://github.com/juiceybgg/VHOLUME-Ranked/releases/tag/v0.2.0) | 27187938 | 2026-12-07 | `download_depot 4131730 4131731 2985679059996029881` |
+| [0.1.0](https://github.com/juiceybgg/VHOLUME-Ranked/releases/tag/v0.1.0) | 26877153 | 2026-11-25 | `download_depot 4131730 4131731 3802526547632874139` |
+
+<!-- /versions -->
 
 </details>
 
